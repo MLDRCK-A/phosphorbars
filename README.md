@@ -100,8 +100,6 @@ This packaging recipe has not been tested. Build on the intended target Linux di
 
 ## License
 
-## License
-
 PhosphorBars is free and open-source software released under the MIT License.
 
 You are free to use, modify, and redistribute this software, including for commercial purposes, under the terms of the license.
